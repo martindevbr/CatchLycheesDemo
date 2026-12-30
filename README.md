@@ -1,0 +1,181 @@
+# Catch Lychees Demo
+
+Um jogo de sobrevivência em 2D para Windows. A Terra mandou uma pessoa a um planeta novo, muito parecido com o nosso. O foguete se partiu na chegada. Agora é você, uma picareta e o que o chão guarda.
+
+Cave, plante, construa um abrigo, faça ferramentas melhores e desça cada vez mais. À noite, tenha paredes, luz e uma arma. A terra, a areia, a água e o fogo se comportam como matéria de verdade: a areia escorre, a água procura o fundo e a madeira queima.
+
+[English below](#english)
+
+## O que a demo tem
+
+- Um mundo novo a cada partida, com dia e noite, bichos, plantas, cavernas e inimigos.
+- O caminho da madeira e da pedra até o **ferro e o aço**. Ali o progresso da demo termina. Você pode continuar jogando no seu mundo.
+- Um treinamento curto para quem nunca jogou. Dá para pular.
+- Roça com sementes, colmeias com mel, previsão do tempo, chuva, neve e meteoros.
+- Um jogador, ou até quatro juntos.
+
+É uma versão de teste: há erros, e algumas coisas ainda vão mudar. A demo guarda os mundos em uma pasta só dela.
+
+## Do que você precisa
+
+- Windows 10 ou 11, de 64 bits.
+- Uma placa de vídeo com o driver em dia. Se o jogo ficar lento, mude a Qualidade em Ajustes.
+- Microsoft Edge WebView2. Ele já vem no Windows 11 e em quase todo Windows 10. Se faltar, baixe no site da Microsoft.
+- Teclado e mouse, ou um controle.
+
+## Baixar e instalar
+
+| Arquivo | Para quê | Tamanho | SHA-256 |
+|---|---|---|---|
+| CatchLycheesDemo.exe | jogar no Windows | 51 MB | `66e2816fcdb8d21f4b363b9e8321721292b0a0dedb19a2590a5c8441c8d9a671` |
+| CatchLycheesDemo-Server-windows-x64.zip | servidor, Windows | 2 MB | `729c5317f47d992acb93121b236e94788e6f6714755254335e4002c354d56e0e` |
+| CatchLycheesDemo-Server-linux-x64.tar.gz | servidor, Linux | 2 MB | `bfeedb979ca941e3a41ed358821aa1daae8ce7e65d399ed3f74e4ec24b1dfc45` |
+
+1. Baixe o arquivo do Windows só desta página.
+2. Abra o arquivo. Ele é o jogo inteiro, sem instalador.
+3. Leia e aceite os termos. O jogo começa.
+
+O Windows pode avisar que não conhece o programa. Antes de continuar, confira se o arquivo é o mesmo desta página. No PowerShell:
+
+```
+Get-FileHash .\CatchLycheesDemo.exe
+```
+
+O resultado tem de ser igual ao SHA-256 da tabela. Se for diferente, apague o arquivo.
+
+Para remover o jogo, apague o arquivo. Seus mundos ficam no computador até você apagar cada um em Mundos.
+
+## Teclado e mouse
+
+| Tecla | O que faz |
+|---|---|
+| A, D | andar |
+| Shift | correr |
+| Espaço | pular |
+| W, S | subir, descer |
+| C | esquivar |
+| Botão esquerdo | usar, quebrar, atacar, abrir baús, portas e bancadas |
+| Botão direito | abrir, desfazer |
+| F | abrir, tirar |
+| 1 a 0, roda do mouse | escolher o item |
+| E | mochila e criação |
+| M | mapa |
+| J | diário |
+| P | progresso |
+| R | tocha na outra mão |
+| G | trocar a flecha |
+| Q | largar |
+| Ctrl + roda | aproximar ou afastar |
+| Esc | pausa |
+
+As teclas podem ser trocadas em Ajustes.
+
+## Controle
+
+| Botão | O que faz |
+|---|---|
+| Direcional esquerdo | andar. Até o fim, correr |
+| Direcional direito | mirar |
+| RT | usar o que está na mão |
+| LT | pôr o último bloco, ou quebrar |
+| A | pular |
+| B | agachar. Andando, esquivar |
+| X | abrir, pegar de volta |
+| Y | mochila |
+| LB, RB | item anterior, próximo item. Segure LB para ver todos |
+| Cruz para cima | criar |
+| Cruz para baixo | luz na outra mão |
+| Cruz para a esquerda | largar um |
+| Cruz para a direita | próxima flecha ou diário |
+| View, Menu | mapa, pausa |
+
+Os botões também podem ser trocados em Ajustes.
+
+## Jogar junto
+
+Até **quatro pessoas** no mesmo mundo. Todas precisam da mesma versão da demo.
+
+Esta parte ainda está em teste. Ela foi mais testada com duas pessoas e funciona melhor na mesma rede. Quem abre o mundo deve ser quem tem o computador mais forte.
+
+1. Quem é dono do mundo escolhe **Jogar junto**, **Abrir para amigos**, e manda o código.
+2. Os outros escolhem **Jogar junto** e escrevem o código.
+
+Na mesma rede, o mundo aparece na lista e o dono aceita quem pede para entrar.
+
+Pela internet, o dono libera no roteador a porta TCP que o jogo mostra, quase sempre a 47624, e manda aos amigos o endereço público com o código, como o jogo explica na tela. Quem não quer mexer no roteador pode usar um servidor.
+
+Dê o código só a quem você conhece. A conexão entre dois jogadores é direta: um pode ver o endereço de internet do outro. Ela não é cifrada, então não escreva senhas nem dados pessoais na conversa.
+
+## Servidor
+
+O servidor deixa um mundo aberto o tempo todo, para até quatro pessoas, sem ninguém precisar ser o dono da partida. Ele não tem janela e roda em Linux ou Windows de 64 bits. Uma máquina pequena basta: 1 processador e 1 GB de memória.
+
+1. Rode o servidor uma vez em uma pasta vazia. Ele cria `servidor.toml` e `convite.txt`.
+2. Em `servidor.toml`, preencha `endereco` com o endereço da máquina. Reinicie o servidor.
+3. Libere a porta TCP 47624 no firewall da máquina.
+4. Mande aos amigos a última linha de `convite.txt`.
+5. No jogo: **Jogar junto**, **Servidor dedicado**, **Adicionar servidor**. Cole a linha em Endereço.
+
+Não mostre a ninguém o arquivo `chave.pem`: ele é a identidade do seu servidor. Convide só amigos, porque quem altera o próprio jogo ainda consegue trapacear.
+
+## Problemas conhecidos
+
+- Em computadores mais fracos, o jogo pode ficar lento em lugares com muita água, fogo ou bichos.
+- A primeira abertura demora mais que as seguintes.
+- Se o computador de quem abriu o mundo ficar sobrecarregado, os amigos podem cair. O jogo tenta voltar sozinho em alguns segundos.
+- Pela internet, sem servidor, alguns roteadores não deixam os amigos entrar.
+- Se a placa de vídeo parar de responder, o jogo tenta salvar e abrir a tela de novo. Isso pode levar alguns segundos. Se você esperava um servidor voltar, escolha o servidor de novo.
+- Quem corre na direção de um meteoro ainda pode morrer com o fogo dele.
+- Uma queda de energia ou um defeito no disco pode apagar um mundo. Em Mundos, use **Salvar cópia** para o que você não quer perder.
+- O Windows 10 ainda não entra em servidores dedicados. Entre amigos, ele joga normalmente.
+- O jogo e o servidor precisam ser da mesma versão.
+- Enquanto crescem, algumas árvores ainda mostram folhas soltas por um instante.
+- Quando você anda para muito longe e volta, algumas árvores podem ter caído.
+- O que está solto no chão some quando você fecha o mundo. Pegue ou guarde em um baú antes de sair.
+- Mundos da demo podem não abrir em versões futuras.
+
+Achou outro? Escreva para contato@hexor.com.br. Conte o que você fazia e, se puder, mande uma imagem da tela.
+
+## Antes de jogar
+
+Recomendamos o jogo para maiores de 16 anos, por violência, medo e conversa entre jogadores. Essa indicação é nossa. Ainda não há classificação oficial. Quem tem menos de 18 anos joga com o acordo dos pais.
+
+**Aviso de saúde:** o jogo tem clarões, raios e explosões, que podem causar crises em quem tem epilepsia fotossensível. Se sentir tontura, visão alterada ou tremor, pare na hora e procure um médico.
+
+## Termos de uso, em resumo
+
+- Você pode jogar, gravar e transmitir, também em canais com anúncios.
+- Não pode vender o programa, nem publicá-lo em outro lugar. Para mostrar a um amigo, mande o link desta página.
+- Não pode tirar do jogo a arte, os sons ou o código para usar em outra coisa, salvo o que a lei permite.
+- Os mundos que você cria são seus.
+- Esta é uma versão de teste e tem erros. Seus direitos de consumidor continuam inteiros.
+
+## Privacidade, em resumo
+
+- Não há conta, anúncio, compra nem estatística de uso. Nós não recebemos nenhum dado do que você joga.
+- Mundos, ajustes e a data em que você aceitou os termos ficam no seu computador.
+- Em Jogar junto, os outros veem o nome e a aparência do seu explorador e o que você escreve. Quem se conecta direto a você pode ver o seu endereço de internet.
+- O jogo usa o Microsoft Edge WebView2, que pode enviar à Microsoft dados de diagnóstico e de segurança, conforme a política dela.
+
+Os textos completos aparecem antes da primeira partida e depois em Ajustes, Sobre, com os créditos de imagens, fontes e sons.
+
+---
+
+# English
+
+**Catch Lychees Demo** is a 2D survival game for Windows. Earth sent one person to a new planet, much like our own. The rocket broke apart on landing. Dig, plant, build a shelter, make better tools and go deeper. The game itself is in Portuguese only.
+
+- **What is in the demo:** everything from wood and stone up to **iron and steel**, where progress ends. You can keep playing in your world.
+- **You need:** 64-bit Windows 10 or 11, a graphics card with a current driver, and Microsoft Edge WebView2, which most systems already have.
+- **Install:** download the Windows file from the table above, compare its SHA-256, and open it. There is no installer.
+- **Keys:** A and D walk, Shift runs, Space jumps, left button uses and breaks, right button opens, E opens the bag, M the map, Esc pauses. Controllers work too.
+- **Play together:** up to four people, all with the same version. The owner of the world picks *Jogar junto*, *Abrir para amigos*, and sends the code. Over the internet, forward the TCP port shown in the game (usually 47624) and send your public address with the code, or run the server. This part is still in test: it has been tried most with two players and works best on the same network.
+- **Age and health:** we recommend it for ages 16 and up. This is our own advice, not an official rating. The game has flashes that may trigger seizures in people with photosensitive epilepsy.
+- **Terms:** play, record and stream it freely. Do not sell it or upload it elsewhere; share the link to this page.
+- **Privacy:** no account, no ads, no usage tracking, and we receive no data about your play. Players who connect directly can see each other's internet address, and that connection is not encrypted. WebView2 may send diagnostic data to Microsoft.
+
+This is a test version and it has faults. Tell us about them: contato@hexor.com.br.
+
+---
+
+Feito pela [Hexor](https://hexor.com.br). Powered by Lychee Lang.
