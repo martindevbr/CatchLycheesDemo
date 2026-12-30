@@ -12,6 +12,8 @@ Cave, plante, construa um abrigo, faça ferramentas melhores e desça cada vez m
 - O caminho da madeira e da pedra até o **ferro e o aço**. Ali o progresso da demo termina. Você pode continuar jogando no seu mundo.
 - Um treinamento curto para quem nunca jogou. Dá para pular.
 - Roça com sementes, colmeias com mel, previsão do tempo, chuva, neve e meteoros.
+- Um mar com corais, cardumes, algas e navios afundados.
+- Barcos, e uma jangada que cresce e leva uma casa em cima.
 - Um jogador, ou até quatro juntos.
 
 É uma versão de teste: há erros, e algumas coisas ainda vão mudar. A demo guarda os mundos em uma pasta só dela.
@@ -25,14 +27,16 @@ Cave, plante, construa um abrigo, faça ferramentas melhores e desça cada vez m
 
 ## Baixar e instalar
 
+Os arquivos do Windows e do servidor estão na [versão mais nova](https://github.com/martindevbr/CatchLycheesDemo/releases/latest). O do Xbox está na [0.1.0](https://github.com/martindevbr/CatchLycheesDemo/releases/tag/demo-0.1.0).
+
 | Arquivo | Para quê | Tamanho | SHA-256 |
 |---|---|---|---|
-| CatchLycheesDemo.exe | jogar no Windows | 51 MB | `66e2816fcdb8d21f4b363b9e8321721292b0a0dedb19a2590a5c8441c8d9a671` |
-| CatchLycheesDemo-Server-windows-x64.zip | servidor, Windows | 2 MB | `729c5317f47d992acb93121b236e94788e6f6714755254335e4002c354d56e0e` |
-| CatchLycheesDemo-Server-linux-x64.tar.gz | servidor, Linux | 2 MB | `bfeedb979ca941e3a41ed358821aa1daae8ce7e65d399ed3f74e4ec24b1dfc45` |
+| CatchLycheesDemo.exe | jogar no Windows | 51 MB | `c912b8f3591a3ae6f4ff7f678d735135cd9409987501d2ef3a81799f43569acb` |
+| CatchLycheesDemo-Server-windows-x64.zip | servidor, Windows | 2 MB | `1c7cee36969ad522c2d434dc0a9e10092ea9d3634512ec144687249d5cf2c4bf` |
+| CatchLycheesDemo-Server-linux-x64.tar.gz | servidor, Linux | 2 MB | `80bc644c5558522031c13ca045a6f5de41123821cc6fb9cfdfa243c1339d8e04` |
 | CatchLycheesDemo-Xbox.msix | Xbox em Dev Mode | 179 MB | `9fa3da700a5f8cfe19c3dc68905dfa56c29bf186ebf03f0e422048915c5d9110` |
 
-1. Baixe o arquivo do Windows só desta página.
+1. Baixe o arquivo do Windows só daqui.
 2. Abra o arquivo. Ele é o jogo inteiro, sem instalador.
 3. Leia e aceite os termos. O jogo começa.
 
@@ -57,7 +61,7 @@ Para remover o jogo, apague o arquivo. Seus mundos ficam no computador até voc�
 | C | esquivar |
 | Botão esquerdo | usar, quebrar, atacar, abrir baús, portas e bancadas |
 | Botão direito | abrir, desfazer |
-| F | abrir, tirar |
+| F | abrir, tirar, pegar ou soltar o remo |
 | 1 a 0, roda do mouse | escolher o item |
 | E | mochila e criação |
 | M | mapa |
@@ -81,7 +85,7 @@ As teclas podem ser trocadas em Ajustes.
 | LT | pôr o último bloco, ou quebrar |
 | A | pular |
 | B | agachar. Andando, esquivar |
-| X | abrir, pegar de volta |
+| X | abrir, pegar de volta, pegar ou soltar o remo |
 | Y | mochila |
 | LB, RB | item anterior, próximo item. Segure LB para ver todos |
 | Cruz para cima | criar |
@@ -91,6 +95,14 @@ As teclas podem ser trocadas em Ajustes.
 | View, Menu | mapa, pausa |
 
 Os botões também podem ser trocados em Ajustes.
+
+## Casa na jangada
+
+1. Faça a jangada e ponha na água. Suba nela: você anda livre em cima.
+2. Faça **Peças de jangada** (4 madeiras e 1 corda) e ponha nas pontas. Ela vai até 16 blocos de comprimento.
+3. Ponha blocos, paredes de fundo, porta, cama, baú e tocha em cima, como em terra firme.
+4. Olhe o peso que aparece na tela. Pesada demais, ela afunda mais na água e não aceita mais nada.
+5. Para navegar, chegue perto do remo e aperte **F**. Depois use A e D. Aperte F de novo para soltar.
 
 ## Jogar junto
 
@@ -127,6 +139,8 @@ Só para Xbox Series X|S em **Dev Mode**, o modo de desenvolvedor da Microsoft. 
 2. No navegador do computador, abra o endereço que aparece ali e adicione o pacote desta página.
 3. No Dev Home, mude o tipo do aplicativo para **Game**. Sem isso, o jogo recebe pouca memória e fica lento.
 
+**O arquivo do Xbox ainda é o da versão 0.1.0.** As novidades da 0.1.1 não estão nele.
+
 **Teste no Xbox: só um teste curto, em um Xbox Series X.** O jogo abriu, passou pelas telas de aviso e de aceite, entrou no mundo e rodou perto de 60 quadros por segundo em 1080p. Os botões foram enviados pela rede: ainda não testamos com um controle de verdade, nem em um Xbox Series S. Cada abertura leva uns 18 segundos. Depois de instalar ou atualizar, mude o tipo do jogo para Game no Dev Home; o LEIA-ME mostra como. Se algo der errado, escreva para contato@hexor.com.br.
 
 É o jogo refeito para rodar direto no console, sem navegador, e está atrás da versão de Windows. O que você joga: um mundo com dia e noite, bichos, plantas, cavernas, chuva, meteoros e inimigos, da madeira até o ferro e o aço. O arquivo LEIA-ME-Xbox.txt traz os controles.
@@ -149,12 +163,12 @@ Só para Xbox Series X|S em **Dev Mode**, o modo de desenvolvedor da Microsoft. 
 - Se o computador de quem abriu o mundo ficar sobrecarregado, os amigos podem cair. O jogo tenta voltar sozinho em alguns segundos.
 - Pela internet, sem servidor, alguns roteadores não deixam os amigos entrar.
 - Se a placa de vídeo parar de responder, o jogo tenta salvar e abrir a tela de novo. Isso pode levar alguns segundos. Se você esperava um servidor voltar, escolha o servidor de novo.
-- Quem corre na direção de um meteoro ainda pode morrer com o fogo dele.
 - Uma queda de energia ou um defeito no disco pode apagar um mundo. Em Mundos, use **Salvar cópia** para o que você não quer perder.
 - O Windows 10 ainda não entra em servidores dedicados. Entre amigos, ele joga normalmente.
-- O jogo e o servidor precisam ser da mesma versão.
+- O jogo e o servidor precisam ser da mesma versão. Quem tem a 0.1.0 não entra em um mundo da 0.1.1.
+- A chuva desenhada e a luz da tocha ainda atravessam as paredes da casa na jangada.
+- Se a jangada de um amigo sair do lugar enquanto a pessoa está fora, a cama dela pode ficar no mar aberto.
 - Enquanto crescem, algumas árvores ainda mostram folhas soltas por um instante.
-- Quando você anda para muito longe e volta, algumas árvores podem ter caído.
 - O que está solto no chão some quando você fecha o mundo. Pegue ou guarde em um baú antes de sair.
 - Mundos da demo podem não abrir em versões futuras.
 
@@ -192,6 +206,7 @@ Os textos completos aparecem antes da primeira partida e depois em Ajustes, Sobr
 - **What is in the demo:** everything from wood and stone up to **iron and steel**, where progress ends. You can keep playing in your world.
 - **You need:** 64-bit Windows 10 or 11, a graphics card with a current driver, and Microsoft Edge WebView2, which most systems already have.
 - **Install:** download the Windows file from the table above, compare its SHA-256, and open it. There is no installer.
+- **New in 0.1.1:** a living sea, a raft you can extend and build a house on, walking on boats, swimming zombies, better waves and slower progress. The Xbox file is still 0.1.0.
 - **Keys:** A and D walk, Shift runs, Space jumps, left button uses and breaks, right button opens, E opens the bag, M the map, Esc pauses. Controllers work too.
 - **Play together:** up to four people, all with the same version. The owner of the world picks *Jogar junto*, *Abrir para amigos*, and sends the code. Over the internet, forward the TCP port shown in the game (usually 47624) and send your public address with the code, or run the server. This part is still in test: it has been tried most with two players and works best on the same network.
 - **Xbox:** Series X|S in Dev Mode only.
