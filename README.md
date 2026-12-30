@@ -30,6 +30,7 @@ Cave, plante, construa um abrigo, faça ferramentas melhores e desça cada vez m
 | CatchLycheesDemo.exe | jogar no Windows | 51 MB | `66e2816fcdb8d21f4b363b9e8321721292b0a0dedb19a2590a5c8441c8d9a671` |
 | CatchLycheesDemo-Server-windows-x64.zip | servidor, Windows | 2 MB | `729c5317f47d992acb93121b236e94788e6f6714755254335e4002c354d56e0e` |
 | CatchLycheesDemo-Server-linux-x64.tar.gz | servidor, Linux | 2 MB | `bfeedb979ca941e3a41ed358821aa1daae8ce7e65d399ed3f74e4ec24b1dfc45` |
+| CatchLycheesDemo-Xbox.msix | Xbox em Dev Mode | 179 MB | `9fa3da700a5f8cfe19c3dc68905dfa56c29bf186ebf03f0e422048915c5d9110` |
 
 1. Baixe o arquivo do Windows só desta página.
 2. Abra o arquivo. Ele é o jogo inteiro, sem instalador.
@@ -118,6 +119,29 @@ O servidor deixa um mundo aberto o tempo todo, para até quatro pessoas, sem nin
 
 Não mostre a ninguém o arquivo `chave.pem`: ele é a identidade do seu servidor. Convide só amigos, porque quem altera o próprio jogo ainda consegue trapacear.
 
+## Xbox
+
+Só para Xbox Series X|S em **Dev Mode**, o modo de desenvolvedor da Microsoft. A demo não está na loja do Xbox e não funciona em um console comum.
+
+1. No console, abra o Dev Home e ligue o acesso remoto.
+2. No navegador do computador, abra o endereço que aparece ali e adicione o pacote desta página.
+3. No Dev Home, mude o tipo do aplicativo para **Game**. Sem isso, o jogo recebe pouca memória e fica lento.
+
+**Teste no Xbox: só um teste curto, em um Xbox Series X.** O jogo abriu, passou pelas telas de aviso e de aceite, entrou no mundo e rodou perto de 60 quadros por segundo em 1080p. Os botões foram enviados pela rede: ainda não testamos com um controle de verdade, nem em um Xbox Series S. Cada abertura leva uns 18 segundos. Depois de instalar ou atualizar, mude o tipo do jogo para Game no Dev Home; o LEIA-ME mostra como. Se algo der errado, escreva para contato@hexor.com.br.
+
+É o jogo refeito para rodar direto no console, sem navegador, e está atrás da versão de Windows. O que você joga: um mundo com dia e noite, bichos, plantas, cavernas, chuva, meteoros e inimigos, da madeira até o ferro e o aço. O arquivo LEIA-ME-Xbox.txt traz os controles.
+
+**O que ainda falta no Xbox:**
+
+- Jogar junto.
+- Lista de mundos. O jogo continua sempre no último. "Novo mundo" começa outro, e o anterior não poderá mais ser aberto.
+- A queda do foguete no começo, a criação da pessoa e o treinamento.
+- Pontos, níveis, provas e emblemas. As receitas até o aço já vêm abertas.
+- Ler o diário e os registros encontrados.
+- O painel da previsão do tempo.
+- Trocar os botões, vibração e ajuda na mira.
+- Alguns detalhes da imagem: as máquinas não se mexem, os baús são quase todos iguais, e as abelhas em volta das colmeias, as teias e os ninhos não aparecem.
+
 ## Problemas conhecidos
 
 - Em computadores mais fracos, o jogo pode ficar lento em lugares com muita água, fogo ou bichos.
@@ -170,6 +194,7 @@ Os textos completos aparecem antes da primeira partida e depois em Ajustes, Sobr
 - **Install:** download the Windows file from the table above, compare its SHA-256, and open it. There is no installer.
 - **Keys:** A and D walk, Shift runs, Space jumps, left button uses and breaks, right button opens, E opens the bag, M the map, Esc pauses. Controllers work too.
 - **Play together:** up to four people, all with the same version. The owner of the world picks *Jogar junto*, *Abrir para amigos*, and sends the code. Over the internet, forward the TCP port shown in the game (usually 47624) and send your public address with the code, or run the server. This part is still in test: it has been tried most with two players and works best on the same network.
+- **Xbox:** Series X|S in Dev Mode only.
 - **Age and health:** we recommend it for ages 16 and up. This is our own advice, not an official rating. The game has flashes that may trigger seizures in people with photosensitive epilepsy.
 - **Terms:** play, record and stream it freely. Do not sell it or upload it elsewhere; share the link to this page.
 - **Privacy:** no account, no ads, no usage tracking, and we receive no data about your play. Players who connect directly can see each other's internet address, and that connection is not encrypted. WebView2 may send diagnostic data to Microsoft.
