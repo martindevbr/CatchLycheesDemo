@@ -31,9 +31,9 @@ Os arquivos do Windows e do servidor estão na [versão mais nova](https://githu
 
 | Arquivo | Para quê | Tamanho | SHA-256 |
 |---|---|---|---|
-| CatchLycheesDemo.exe | jogar no Windows | 51 MB | `c912b8f3591a3ae6f4ff7f678d735135cd9409987501d2ef3a81799f43569acb` |
-| CatchLycheesDemo-Server-windows-x64.zip | servidor, Windows | 2 MB | `1c7cee36969ad522c2d434dc0a9e10092ea9d3634512ec144687249d5cf2c4bf` |
-| CatchLycheesDemo-Server-linux-x64.tar.gz | servidor, Linux | 2 MB | `80bc644c5558522031c13ca045a6f5de41123821cc6fb9cfdfa243c1339d8e04` |
+| CatchLycheesDemo.exe | jogar no Windows | 51 MB | `10e7c863eaf943339f1737c3f44842623e0c34e5aea6ee4f9af66f8901e645e4` |
+| CatchLycheesDemo-Server-windows-x64.zip | servidor, Windows | 2 MB | `f4e147ab78e4b9e401a53e8be93b9d8053f1cd4fbd61da7dea72d29d1d8f641e` |
+| CatchLycheesDemo-Server-linux-x64.tar.gz | servidor, Linux | 2 MB | `c1ca89da3f74e0db3fa3b1ea61bb93f08e6b3cdcb7acfe8289d128b0f48d3a7f` |
 | CatchLycheesDemo-Xbox.msix | Xbox em Dev Mode | 179 MB | `9fa3da700a5f8cfe19c3dc68905dfa56c29bf186ebf03f0e422048915c5d9110` |
 
 1. Baixe o arquivo do Windows só daqui.
@@ -62,7 +62,7 @@ Para remover o jogo, apague o arquivo. Seus mundos ficam no computador até voc�
 | Botão esquerdo | usar, quebrar, atacar, abrir baús, portas e bancadas |
 | Botão direito | abrir, desfazer |
 | F | abrir, tirar, pegar ou soltar o remo |
-| 1 a 0, roda do mouse | escolher o item |
+| 1 a 6, roda do mouse | escolher o item |
 | E | mochila e criação |
 | M | mapa |
 | J | diário |
@@ -139,7 +139,7 @@ Só para Xbox Series X|S em **Dev Mode**, o modo de desenvolvedor da Microsoft. 
 2. No navegador do computador, abra o endereço que aparece ali e adicione o pacote desta página.
 3. No Dev Home, mude o tipo do aplicativo para **Game**. Sem isso, o jogo recebe pouca memória e fica lento.
 
-**O arquivo do Xbox ainda é o da versão 0.1.0.** As novidades da 0.1.1 não estão nele.
+**O arquivo do Xbox ainda é o da versão 0.1.0.** As novidades da 0.1.1 e da 0.1.2 não estão nele.
 
 **Teste no Xbox: só um teste curto, em um Xbox Series X.** O jogo abriu, passou pelas telas de aviso e de aceite, entrou no mundo e rodou perto de 60 quadros por segundo em 1080p. Os botões foram enviados pela rede: ainda não testamos com um controle de verdade, nem em um Xbox Series S. Cada abertura leva uns 18 segundos. Depois de instalar ou atualizar, mude o tipo do jogo para Game no Dev Home; o LEIA-ME mostra como. Se algo der errado, escreva para contato@hexor.com.br.
 
@@ -164,12 +164,9 @@ Só para Xbox Series X|S em **Dev Mode**, o modo de desenvolvedor da Microsoft. 
 - Pela internet, sem servidor, alguns roteadores não deixam os amigos entrar.
 - Se a placa de vídeo parar de responder, o jogo tenta salvar e abrir a tela de novo. Isso pode levar alguns segundos. Se você esperava um servidor voltar, escolha o servidor de novo.
 - Uma queda de energia ou um defeito no disco pode apagar um mundo. Em Mundos, use **Salvar cópia** para o que você não quer perder.
-- O Windows 10 ainda não entra em servidores dedicados. Entre amigos, ele joga normalmente.
-- O jogo e o servidor precisam ser da mesma versão. Quem tem a 0.1.0 não entra em um mundo da 0.1.1.
-- A chuva desenhada e a luz da tocha ainda atravessam as paredes da casa na jangada.
-- Se a jangada de um amigo sair do lugar enquanto a pessoa está fora, a cama dela pode ficar no mar aberto.
-- Enquanto crescem, algumas árvores ainda mostram folhas soltas por um instante.
-- O que está solto no chão some quando você fecha o mundo. Pegue ou guarde em um baú antes de sair.
+- A entrada em servidores dedicados pelo Windows 10 é nova e ainda não foi testada em um PC com Windows 10.
+- O jogo e o servidor precisam ser da mesma versão. Quem tem uma versão mais antiga não entra em um mundo da 0.1.2.
+- Enquanto crescem, algumas árvores ainda mostram botões de flor ou folhas pequenas soltas por um instante.
 - Mundos da demo podem não abrir em versões futuras.
 
 Achou outro? Escreva para contato@hexor.com.br. Conte o que você fazia e, se puder, mande uma imagem da tela.
@@ -206,6 +203,7 @@ Os textos completos aparecem antes da primeira partida e depois em Ajustes, Sobr
 - **What is in the demo:** everything from wood and stone up to **iron and steel**, where progress ends. You can keep playing in your world.
 - **You need:** 64-bit Windows 10 or 11, a graphics card with a current driver, and Microsoft Edge WebView2, which most systems already have.
 - **Install:** download the Windows file from the table above, compare its SHA-256, and open it. There is no installer.
+- **New in 0.1.2:** a bar with six places, things on the ground stay after saving, rain and light stop at the walls of a raft house, and mends for ladders, beds and servers.
 - **New in 0.1.1:** a living sea, a raft you can extend and build a house on, walking on boats, swimming zombies, better waves and slower progress. The Xbox file is still 0.1.0.
 - **Keys:** A and D walk, Shift runs, Space jumps, left button uses and breaks, right button opens, E opens the bag, M the map, Esc pauses. Controllers work too.
 - **Play together:** up to four people, all with the same version. The owner of the world picks *Jogar junto*, *Abrir para amigos*, and sends the code. Over the internet, forward the TCP port shown in the game (usually 47624) and send your public address with the code, or run the server. This part is still in test: it has been tried most with two players and works best on the same network.
