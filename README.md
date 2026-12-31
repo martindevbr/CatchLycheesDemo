@@ -34,11 +34,11 @@ Os arquivos estão na [versão mais nova](https://github.com/martindevbr/Explore
 
 | Arquivo | Para quê | Tamanho | SHA-256 |
 |---|---|---|---|
-| ExplorerLycheesDemo-Instalar.exe | jogar no Windows | 375 MB | `c58d48015d7d8da682ea78f7579a94c120fdcb13f1608c7446fefa1f4a081913` |
-| ExplorerLycheesDemo-Windows.zip | o mesmo jogo, sem instalador | 371 MB | `f1cbbc0c06a54cda3e4c59a5ed23c23d77eca62df8e67e296c32dcecdd872443` |
-| ExplorerLycheesDemo-Server-windows-x64.zip | servidor, Windows | 1,9 MB | `236063704e63415975b401b3850500bcb98a0f21f840da49d37c5a470119f098` |
-| ExplorerLycheesDemo-Server-linux-x64.tar.gz | servidor, Linux | 1,9 MB | `13b47cf77454eb4e806804b0f24f47f2578950002c80ebf5d86255fac2776b73` |
-| ExplorerLycheesDemo-Xbox-x64.msix | Xbox Series X\|S em Dev Mode | 368 MB | `fa93cb57c5aa08e432342306c45f0ccc36366d276745604f53caf1d1e7498d1a` |
+| ExplorerLycheesDemo-Instalar.exe | jogar no Windows | 375 MB | `77a2e5885348eadf41b12acd5e26e003b9793764a6fc8391ff977ca45880bc40` |
+| ExplorerLycheesDemo-Windows.zip | o mesmo jogo, sem instalador | 371 MB | `17cb4eff229a9115c64ec5ee95de69c5b7e9d982b14ab014b6d8b39a33cbdd58` |
+| ExplorerLycheesDemo-Server-windows-x64.zip | servidor, Windows | 1,9 MB | `f4edb0f7aa2c0fd16108e18b2656ec682d715a2f9ff72d9e20cf4bbc0d724b12` |
+| ExplorerLycheesDemo-Server-linux-x64.tar.gz | servidor, Linux | 1,9 MB | `0ebc1f58873ffa54ad11515a79fa7359132ed33835ce88a7f5c13814928bee24` |
+| ExplorerLycheesDemo-Xbox-x64.msix | Xbox Series X\|S em Dev Mode | 368 MB | `add74a66c158b193065b5e35b780c492852934397031572bb529ba44dbd51ded` |
 
 `lista.txt` diz ao jogo qual é a versão mais nova. Você não precisa baixar esse arquivo.
 
@@ -58,7 +58,7 @@ Get-FileHash .\ExplorerLycheesDemo-Instalar.exe
 
 O resultado tem de ser igual ao SHA-256 da tabela. Se for diferente, apague o arquivo.
 
-**Quem já jogava a demo:** instale por cima: mundos e ajustes continuam. Quem tem a 0.4.0 pode continuar nela, porque as duas jogam juntas. Os mundos da 0.2.0 e da 0.3.0 também abrem. Depois de salvar um deles aqui, não conte com abri-lo em uma versão anterior à 0.4.0.
+**Quem já jogava a demo:** instale por cima: mundos e ajustes continuam. Quem tem a 0.4.0 ou a 0.4.1 pode continuar nela, porque as três jogam juntas. Os mundos da 0.2.0 e da 0.3.0 também abrem. Depois de salvar um deles aqui, não conte com abri-lo em uma versão anterior à 0.4.0.
 
 **Atualizar:** o jogo avisa quando há uma versão nova e abre esta página. Baixe o instalador novo e instale por cima: seus mundos e ajustes continuam. O jogo não baixa nem instala nada sozinho. Em Ajustes, Sobre, você pode desligar o aviso.
 
@@ -102,8 +102,8 @@ As teclas podem ser trocadas em Ajustes.
 | Direcional esquerdo | andar. Pouco inclinado, devagar |
 | Clique no direcional esquerdo | correr, até soltar ou clicar de novo |
 | Direcional esquerdo para baixo e para o lado | andar agachado |
-| Direcional direito | mirar, escolher o bloco para quebrar ou o lugar para construir |
-| RT | usar o que está na mão. Com um bloco na mão, segure para construir em linha |
+| Direcional direito | mirar, escolher o lugar para construir ou, se você quiser, um bloco certo para quebrar |
+| RT | usar o que está na mão. A ferramenta bate no que está na frente. Com um bloco na mão, segure para construir em linha |
 | LT | pôr o último bloco, ou quebrar |
 | A | pular |
 | B | segurar: agachar. Toque rápido andando: esquivar. Cancela um arremesso ou um tiro de arco |
@@ -138,8 +138,9 @@ Na criação:
 
 Os botões também podem ser trocados em Ajustes.
 
-## Lutar, arremessar e escalar
+## Cavar, lutar, arremessar e escalar
 
+- **Cavar:** com o controle, segure RT: a ferramenta bate no que está na frente, ou embaixo e em cima com o direcional esquerdo. Com o mouse, ela bate no bloco que você aponta ou, se ele está longe, no que estiver no caminho. O que você construiu fica de pé, a não ser que você aponte para ele. Com água ou lava à vista atrás do bloco, a ferramenta para, a não ser que você tenha escolhido o bloco: aperte de novo para continuar.
 - **Espada:** três toques seguidos dão três golpes diferentes. Segure para o golpe forte. No ar, ela desce de ponta. Correndo, ela dá uma estocada.
 - **Arco:** segure para puxar a corda e solte para atirar.
 - **Arremesso:** segure, veja o caminho e solte. O que cai no chão pode ser pego de volta. Comida se desfaz e vira isca.
@@ -164,7 +165,7 @@ Em Ajustes dá para trocar segurar e soltar por dois toques, esconder o caminho 
 
 ## Jogar junto
 
-Até **quatro pessoas** no mesmo mundo. A 0.4.0 e a 0.4.1 jogam juntas, também em servidores de qualquer uma das duas. Versões mais antigas não entram.
+Até **quatro pessoas** no mesmo mundo. A 0.4.0, a 0.4.1 e a 0.4.2 jogam juntas, também em servidores de qualquer uma das três. Versões mais antigas não entram.
 
 Esta parte ainda está em teste. Ela foi mais testada com duas pessoas e funciona melhor na mesma rede. Quem abre o mundo deve ser quem tem o computador mais forte.
 
@@ -198,12 +199,14 @@ Só para Xbox Series X|S em **Dev Mode**, o modo de desenvolvedor da Microsoft. 
 2. Instale o pacote pelo Device Portal, como o LEIA-ME-Xbox.txt explica. Já tem a demo no console? Instale por cima, sem desinstalar.
 3. No Dev Home, mude o tipo do jogo para **Game**. É preciso repetir isso depois de cada atualização.
 
-**"Jogar junto" ainda não funciona no Xbox.** Jogamos em um Xbox Series X. Ainda não testamos em um Series S.
+**"Jogar junto" ainda não funciona no Xbox.** Jogamos versões anteriores em um Xbox Series X. A 0.4.2 ainda não foi testada no console, e nenhuma versão em um Series S.
 
 <!--/XBOX-->
 ## Problemas conhecidos
 
-- Em uma janela pequena (1024x768), com o controle, o texto da Bancada na tela de criação passa um pouco da moldura. Será corrigido na próxima versão.
+- Ainda não testamos o novo jeito de cavar com um controle de verdade na mão, nem no Xbox.
+- Em uma janela pequena (1024x768), com o controle, o texto da Bancada na tela de criação passa um pouco da moldura. A correção está em testes.
+- Formigas podem montar o formigueiro em cima da cauda do foguete e cobrir parte dela com terra. A correção está em testes.
 - Em computadores mais fracos, o jogo pode ficar lento em lugares com muita água, fogo ou bichos.
 - A primeira abertura demora mais que as seguintes, também depois de trocar o driver da placa de vídeo.
 - O Windows ou o antivírus pode desconfiar do instalador, porque ele ainda não tem assinatura da Microsoft. Confira o SHA-256 antes de abrir.
@@ -212,7 +215,7 @@ Só para Xbox Series X|S em **Dev Mode**, o modo de desenvolvedor da Microsoft. 
 - A placa de vídeo pode parar de responder. Se isso acontecer, o jogo abre de novo sozinho e volta ao último salvamento.
 - Se a placa parar enquanto você joga com amigos: quem hospeda volta sozinho ao mundo, mas precisa abri-lo de novo e mandar o código novo. Quem é visitante volta ao menu e entra de novo por Jogar junto.
 - Uma queda de energia ou um defeito no disco pode apagar um mundo. Em Mundos, use **Salvar cópia** para o que você não quer perder.
-- A 0.4.0 e a 0.4.1 não jogam com a 0.3.0 nem com versões mais antigas.
+- A 0.4.0, a 0.4.1 e a 0.4.2 não jogam com a 0.3.0 nem com versões mais antigas.
 - Enquanto crescem, algumas árvores ainda mostram botões de flor ou folhas pequenas soltas por um instante.
 - Subindo um morro íngreme, uma estocada pode passar por baixo do inimigo. Mire nele.
 - Mundos da demo podem não abrir em versões futuras.
@@ -252,10 +255,10 @@ Os textos completos aparecem antes da primeira partida e depois em Ajustes, Sobr
 - **You need:** 64-bit Windows 10 (1803 or newer) or 11 and a DirectX 12 graphics card with a current driver. Not tried yet: Windows 10 and weak graphics built into the processor. WebView2 is no longer needed.
 - **Install:** if you have an older version, install over it; worlds and settings stay. Download the installer from the table above, compare its SHA-256, and open it. It installs for you only, without an administrator. There is also a .zip without an installer. Windows may warn that it does not know the installer, because it is not signed. Your worlds of the older demo come over by themselves.
 - **Updates:** the game tells you when there is a newer version and opens this page. Install the new one over the old; your worlds stay. You can turn the notice off in the settings.
-- **New in 0.4.1:** the crafting list no longer stays empty after you leave a bench. With a controller there is one mark when building, and the block goes exactly there; the bag is larger, and every crafting button can be reached. Chests have a button to store everything. Zombies have whole hands. You need not update: 0.4.0 plays together with 0.4.1, and 0.4.0 servers keep working.
+- **New in 0.4.2:** tools hit what is in front of you, without choosing a block first. With a controller hold RT; the right stick still picks one block. With the mouse the tool hits the block you point at or, if that is far away, what is in the way. What you built is left standing unless you point at it, and it stops before water or lava in sight unless you picked the block yourself. Not tried yet: this with a real controller in the hand, and on the Xbox. You need not update: 0.4.0, 0.4.1 and 0.4.2 play together, and older 0.4 servers keep working.
 - **Keys:** A and D walk, Shift runs, Space jumps, left button uses and breaks, right button opens, E opens the bag, M the map, Esc pauses. Controllers work too.
-- **Play together:** up to four people. 0.4.0 and 0.4.1 play together, servers of either included; older versions cannot join. The owner of the world picks *Jogar junto*, *Abrir para amigos*, and sends the code. Over the internet, forward the TCP port shown in the game (usually 47624) and send your public address with the code, or run the server. This part is still in test: it has been tried most with two players and works best on the same network.
-- **Xbox:** only for Xbox Series X|S in Developer Mode. You sideload ExplorerLycheesDemo-Xbox-x64.msix yourself through the Device Portal; LEIA-ME-Xbox.txt explains how, in Portuguese. Playing together does not work on the Xbox yet.
+- **Play together:** up to four people. 0.4.0, 0.4.1 and 0.4.2 play together, servers of any of them included; older versions cannot join. The owner of the world picks *Jogar junto*, *Abrir para amigos*, and sends the code. Over the internet, forward the TCP port shown in the game (usually 47624) and send your public address with the code, or run the server. This part is still in test: it has been tried most with two players and works best on the same network.
+- **Xbox:** only for Xbox Series X|S in Developer Mode. You sideload ExplorerLycheesDemo-Xbox-x64.msix yourself through the Device Portal; LEIA-ME-Xbox.txt explains how, in Portuguese. Playing together does not work on the Xbox yet, and 0.4.2 has not been tried on the console.
 - **Age and health:** we recommend it for ages 16 and up. This is our own advice, not an official rating. The game has flashes that may trigger seizures in people with photosensitive epilepsy.
 - **Terms:** play, record and stream it freely. Do not sell it or upload it elsewhere; share the link to this page.
 - **Privacy:** no account, no ads, no usage tracking, and we receive no data about your play. Players who connect directly can see each other's internet address, and that connection is not encrypted. At the start the game asks GitHub for a newer version; GitHub sees your internet address.
