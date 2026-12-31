@@ -34,11 +34,11 @@ Os arquivos estão na [versão mais nova](https://github.com/martindevbr/Explore
 
 | Arquivo | Para quê | Tamanho | SHA-256 |
 |---|---|---|---|
-| ExplorerLycheesDemo-Instalar.exe | jogar no Windows | 375 MB | `45ab7c92d272f3ca01023c18e883d36ff9420fe3c2a05fa0eb980b5fd7b5aec0` |
-| ExplorerLycheesDemo-Windows.zip | o mesmo jogo, sem instalador | 371 MB | `a2f9b63962395e2dd32f8cb913721c9f449f8355896d759d155d52ecb80db1bd` |
-| ExplorerLycheesDemo-Server-windows-x64.zip | servidor, Windows | 1,9 MB | `e9e88a549a22b374bdeb0b5fbc6cf73d01b2ade5585326e73b90bb93b308cb9d` |
-| ExplorerLycheesDemo-Server-linux-x64.tar.gz | servidor, Linux | 1,9 MB | `fa55cf18e315391f288072954da703569e808cb71633ce1a60a79a1f98d2609c` |
-| ExplorerLycheesDemo-Xbox-x64.msix | Xbox Series X\|S em Dev Mode | 368 MB | `1c334b6025e3f67359076ca0d8a4244721b57cdd2ad8245677f6177bd760b7e6` |
+| ExplorerLycheesDemo-Instalar.exe | jogar no Windows | 375 MB | `c58d48015d7d8da682ea78f7579a94c120fdcb13f1608c7446fefa1f4a081913` |
+| ExplorerLycheesDemo-Windows.zip | o mesmo jogo, sem instalador | 371 MB | `f1cbbc0c06a54cda3e4c59a5ed23c23d77eca62df8e67e296c32dcecdd872443` |
+| ExplorerLycheesDemo-Server-windows-x64.zip | servidor, Windows | 1,9 MB | `236063704e63415975b401b3850500bcb98a0f21f840da49d37c5a470119f098` |
+| ExplorerLycheesDemo-Server-linux-x64.tar.gz | servidor, Linux | 1,9 MB | `13b47cf77454eb4e806804b0f24f47f2578950002c80ebf5d86255fac2776b73` |
+| ExplorerLycheesDemo-Xbox-x64.msix | Xbox Series X\|S em Dev Mode | 368 MB | `fa93cb57c5aa08e432342306c45f0ccc36366d276745604f53caf1d1e7498d1a` |
 
 `lista.txt` diz ao jogo qual é a versão mais nova. Você não precisa baixar esse arquivo.
 
@@ -58,7 +58,7 @@ Get-FileHash .\ExplorerLycheesDemo-Instalar.exe
 
 O resultado tem de ser igual ao SHA-256 da tabela. Se for diferente, apague o arquivo.
 
-**Quem já jogava a demo:** instale por cima da 0.3.0: mundos e ajustes continuam. Os mundos da 0.2.0 e da 0.3.0 abrem na 0.4.0 e aparecem sozinhos no jogo novo. Depois de salvar um mundo na 0.4.0, não conte com abri-lo em uma versão antiga.
+**Quem já jogava a demo:** instale por cima: mundos e ajustes continuam. Quem tem a 0.4.0 pode continuar nela, porque as duas jogam juntas. Os mundos da 0.2.0 e da 0.3.0 também abrem. Depois de salvar um deles aqui, não conte com abri-lo em uma versão anterior à 0.4.0.
 
 **Atualizar:** o jogo avisa quando há uma versão nova e abre esta página. Baixe o instalador novo e instale por cima: seus mundos e ajustes continuam. O jogo não baixa nem instala nada sozinho. Em Ajustes, Sobre, você pode desligar o aviso.
 
@@ -123,9 +123,18 @@ Com a mochila aberta:
 | Y, um toque | levar o item escolhido para a mão |
 | Y, segurar | escolher o lugar dele: um dos 6 da barra ou a outra mão |
 | Y, com um baú aberto | passar o item para o outro lado |
-| A | criar. Segure para criar vários |
-| X, em algo para criar | criar já na mão |
+| Clique no direcional direito | organizar a mochila e juntar os montes iguais |
 | LT, RT, com um baú aberto | ir para o baú perto, anterior ou próximo |
+
+Na criação:
+
+| Botão | O que faz |
+|---|---|
+| A | criar. Segure para criar vários |
+| X | criar já na mão |
+| Y | ver o que dá para fazer com o item |
+| Direcional direito para o lado | entrar na receita e voltar |
+| B | voltar um passo, depois fechar |
 
 Os botões também podem ser trocados em Ajustes.
 
@@ -155,7 +164,7 @@ Em Ajustes dá para trocar segurar e soltar por dois toques, esconder o caminho 
 
 ## Jogar junto
 
-Até **quatro pessoas** no mesmo mundo. Todas precisam da mesma versão da demo.
+Até **quatro pessoas** no mesmo mundo. A 0.4.0 e a 0.4.1 jogam juntas, também em servidores de qualquer uma das duas. Versões mais antigas não entram.
 
 Esta parte ainda está em teste. Ela foi mais testada com duas pessoas e funciona melhor na mesma rede. Quem abre o mundo deve ser quem tem o computador mais forte.
 
@@ -186,7 +195,7 @@ Não mostre a ninguém o arquivo `chave.pem`: ele é a identidade do seu servido
 Só para Xbox Series X|S em **Dev Mode**, o modo de desenvolvedor da Microsoft. A demo não está na loja do Xbox e não funciona em um console comum.
 
 1. Baixe **ExplorerLycheesDemo-Xbox-x64.msix** e **LEIA-ME-Xbox.txt** na [versão mais nova](https://github.com/martindevbr/ExplorerLycheesDemo/releases/latest).
-2. Instale o pacote pelo Device Portal, como o LEIA-ME-Xbox.txt explica. Tem a 0.3.0? Instale por cima, sem desinstalar.
+2. Instale o pacote pelo Device Portal, como o LEIA-ME-Xbox.txt explica. Já tem a demo no console? Instale por cima, sem desinstalar.
 3. No Dev Home, mude o tipo do jogo para **Game**. É preciso repetir isso depois de cada atualização.
 
 **"Jogar junto" ainda não funciona no Xbox.** Jogamos em um Xbox Series X. Ainda não testamos em um Series S.
@@ -194,6 +203,7 @@ Só para Xbox Series X|S em **Dev Mode**, o modo de desenvolvedor da Microsoft. 
 <!--/XBOX-->
 ## Problemas conhecidos
 
+- Em uma janela pequena (1024x768), com o controle, o texto da Bancada na tela de criação passa um pouco da moldura. Será corrigido na próxima versão.
 - Em computadores mais fracos, o jogo pode ficar lento em lugares com muita água, fogo ou bichos.
 - A primeira abertura demora mais que as seguintes, também depois de trocar o driver da placa de vídeo.
 - O Windows ou o antivírus pode desconfiar do instalador, porque ele ainda não tem assinatura da Microsoft. Confira o SHA-256 antes de abrir.
@@ -202,7 +212,7 @@ Só para Xbox Series X|S em **Dev Mode**, o modo de desenvolvedor da Microsoft. 
 - A placa de vídeo pode parar de responder. Se isso acontecer, o jogo abre de novo sozinho e volta ao último salvamento.
 - Se a placa parar enquanto você joga com amigos: quem hospeda volta sozinho ao mundo, mas precisa abri-lo de novo e mandar o código novo. Quem é visitante volta ao menu e entra de novo por Jogar junto.
 - Uma queda de energia ou um defeito no disco pode apagar um mundo. Em Mundos, use **Salvar cópia** para o que você não quer perder.
-- Amigos e servidor precisam da mesma versão. A 0.4.0 não joga com a 0.3.0 nem com versões mais antigas.
+- A 0.4.0 e a 0.4.1 não jogam com a 0.3.0 nem com versões mais antigas.
 - Enquanto crescem, algumas árvores ainda mostram botões de flor ou folhas pequenas soltas por um instante.
 - Subindo um morro íngreme, uma estocada pode passar por baixo do inimigo. Mire nele.
 - Mundos da demo podem não abrir em versões futuras.
@@ -240,11 +250,11 @@ Os textos completos aparecem antes da primeira partida e depois em Ajustes, Sobr
 
 - **What is in the demo:** everything from wood and stone up to **iron and steel**, where progress ends. You can keep playing in your world.
 - **You need:** 64-bit Windows 10 (1803 or newer) or 11 and a DirectX 12 graphics card with a current driver. Not tried yet: Windows 10 and weak graphics built into the processor. WebView2 is no longer needed.
-- **Install:** if you have 0.3.0, install over it; worlds and settings stay. Download the installer from the table above, compare its SHA-256, and open it. It installs for you only, without an administrator. There is also a .zip without an installer. Windows may warn that it does not know the installer, because it is not signed. Your worlds of the older demo come over by themselves.
+- **Install:** if you have an older version, install over it; worlds and settings stay. Download the installer from the table above, compare its SHA-256, and open it. It installs for you only, without an administrator. There is also a .zip without an installer. Windows may warn that it does not know the installer, because it is not signed. Your worlds of the older demo come over by themselves.
 - **Updates:** the game tells you when there is a newer version and opens this page. Install the new one over the old; your worlds stay. You can turn the notice off in the settings.
-- **New in 0.4.0:** heavy rain and water put out torches and camp fires, which light again when dry. A deleted world can be brought back for 7 days. Temperature and fog change softly between lands. Throwing past a friend works. 0.4.0 cannot play together with 0.3.0 or older, servers included. Worlds from 0.2.0 and 0.3.0 open; once saved in 0.4.0, do not count on opening them in an older version.
+- **New in 0.4.1:** the crafting list no longer stays empty after you leave a bench. With a controller there is one mark when building, and the block goes exactly there; the bag is larger, and every crafting button can be reached. Chests have a button to store everything. Zombies have whole hands. You need not update: 0.4.0 plays together with 0.4.1, and 0.4.0 servers keep working.
 - **Keys:** A and D walk, Shift runs, Space jumps, left button uses and breaks, right button opens, E opens the bag, M the map, Esc pauses. Controllers work too.
-- **Play together:** up to four people, all with the same version. The owner of the world picks *Jogar junto*, *Abrir para amigos*, and sends the code. Over the internet, forward the TCP port shown in the game (usually 47624) and send your public address with the code, or run the server. This part is still in test: it has been tried most with two players and works best on the same network.
+- **Play together:** up to four people. 0.4.0 and 0.4.1 play together, servers of either included; older versions cannot join. The owner of the world picks *Jogar junto*, *Abrir para amigos*, and sends the code. Over the internet, forward the TCP port shown in the game (usually 47624) and send your public address with the code, or run the server. This part is still in test: it has been tried most with two players and works best on the same network.
 - **Xbox:** only for Xbox Series X|S in Developer Mode. You sideload ExplorerLycheesDemo-Xbox-x64.msix yourself through the Device Portal; LEIA-ME-Xbox.txt explains how, in Portuguese. Playing together does not work on the Xbox yet.
 - **Age and health:** we recommend it for ages 16 and up. This is our own advice, not an official rating. The game has flashes that may trigger seizures in people with photosensitive epilepsy.
 - **Terms:** play, record and stream it freely. Do not sell it or upload it elsewhere; share the link to this page.
