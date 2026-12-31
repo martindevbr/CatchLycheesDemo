@@ -1,4 +1,4 @@
-# Catch Lychees Demo
+# Explorer Lychees Demo
 
 Um jogo de sobrevivência em 2D para Windows. A Terra mandou uma pessoa a um planeta novo, muito parecido com o nosso. O foguete se partiu na chegada. Agora é você, uma picareta e o que o chão guarda.
 
@@ -24,20 +24,21 @@ Cave, plante, construa um abrigo, faça ferramentas melhores e desça cada vez m
 
 - Windows 10 (versão 1803 ou mais nova) ou 11, de 64 bits. Ainda não testamos em um PC com Windows 10.
 - Uma placa de vídeo com DirectX 12 e o driver em dia. Ainda não testamos em placas fracas, daquelas que vêm dentro do processador.
-- 560 MB livres no disco para instalar. O jogo instalado ocupa 341 MB, ou até 682 MB enquanto a versão anterior fica guardada.
+- 590 MB livres no disco para instalar. O jogo instalado ocupa 375 MB, ou até 750 MB enquanto a versão anterior fica guardada.
 - Não precisa mais do Microsoft Edge WebView2.
 - Teclado e mouse, ou um controle.
 
 ## Baixar e instalar
 
-Os arquivos estão na [versão mais nova](https://github.com/martindevbr/CatchLycheesDemo/releases/latest).
+Os arquivos estão na [versão mais nova](https://github.com/martindevbr/ExplorerLycheesDemo/releases/latest).
 
 | Arquivo | Para quê | Tamanho | SHA-256 |
 |---|---|---|---|
-| CatchLycheesDemo-Instalar.exe | jogar no Windows | 341 MB | `b5ca0fedc2b25bc0b0024531d6e559d8f25a58d18defa083a0efe3fde0ab284b` |
-| CatchLycheesDemo-Windows.zip | o mesmo jogo, sem instalador | 337 MB | `0b5925748bc7ce8d8659e19b9af29e7b808e309a925fd862451ff4f2e8e60a4f` |
-| CatchLycheesDemo-Server-windows-x64.zip | servidor, Windows | 1,9 MB | `a78e3806759ab2e8271f35b1606a67aea7bf02976ec0e726b5d8f6159cefd85f` |
-| CatchLycheesDemo-Server-linux-x64.tar.gz | servidor, Linux | 1,9 MB | `bdd82b65b642e22f91a3173e3ac9f488f2a2e92022f141206154165958fe396f` |
+| ExplorerLycheesDemo-Instalar.exe | jogar no Windows | 375 MB | `45ab7c92d272f3ca01023c18e883d36ff9420fe3c2a05fa0eb980b5fd7b5aec0` |
+| ExplorerLycheesDemo-Windows.zip | o mesmo jogo, sem instalador | 371 MB | `a2f9b63962395e2dd32f8cb913721c9f449f8355896d759d155d52ecb80db1bd` |
+| ExplorerLycheesDemo-Server-windows-x64.zip | servidor, Windows | 1,9 MB | `e9e88a549a22b374bdeb0b5fbc6cf73d01b2ade5585326e73b90bb93b308cb9d` |
+| ExplorerLycheesDemo-Server-linux-x64.tar.gz | servidor, Linux | 1,9 MB | `fa55cf18e315391f288072954da703569e808cb71633ce1a60a79a1f98d2609c` |
+| ExplorerLycheesDemo-Xbox-x64.msix | Xbox Series X\|S em Dev Mode | 368 MB | `1c334b6025e3f67359076ca0d8a4244721b57cdd2ad8245677f6177bd760b7e6` |
 
 `lista.txt` diz ao jogo qual é a versão mais nova. Você não precisa baixar esse arquivo.
 
@@ -52,12 +53,12 @@ Na primeira vez o jogo demora mais para abrir, porque prepara a placa de vídeo 
 O Windows pode avisar que não conhece o programa. Antes de continuar, confira se o arquivo é o mesmo desta página. No PowerShell:
 
 ```
-Get-FileHash .\CatchLycheesDemo-Instalar.exe
+Get-FileHash .\ExplorerLycheesDemo-Instalar.exe
 ```
 
 O resultado tem de ser igual ao SHA-256 da tabela. Se for diferente, apague o arquivo.
 
-**Quem já jogava a demo:** os mundos da 0.1.2 e da 0.2.0 abrem na 0.3.0 e aparecem sozinhos no jogo novo.
+**Quem já jogava a demo:** instale por cima da 0.3.0: mundos e ajustes continuam. Os mundos da 0.2.0 e da 0.3.0 abrem na 0.4.0 e aparecem sozinhos no jogo novo. Depois de salvar um mundo na 0.4.0, não conte com abri-lo em uma versão antiga.
 
 **Atualizar:** o jogo avisa quando há uma versão nova e abre esta página. Baixe o instalador novo e instale por cima: seus mundos e ajustes continuam. O jogo não baixa nem instala nada sozinho. Em Ajustes, Sobre, você pode desligar o aviso.
 
@@ -137,6 +138,13 @@ Os botões também podem ser trocados em Ajustes.
 
 Em Ajustes dá para trocar segurar e soltar por dois toques, esconder o caminho do arremesso e, quando você joga sozinho, deixar o tempo mais lento ao mirar.
 
+## Fogo, água e mundos
+
+- **Fogo:** a chuva forte e a água apagam a tocha e a fogueira. Quando secam, elas acendem de novo sozinhas. Um teto protege.
+- **Chuva longa:** na floresta a água sobe de verdade, e quem fica parado pode se afogar. Quando o aviso aparecer, suba para um lugar alto.
+- **Fôlego:** só cai quando a boca fica embaixo d'água.
+- **Mundo apagado:** fica 7 dias em **Mundos, Apagados**, e você pode trazê-lo de volta. Depois sai para sempre.
+
 ## Casa na jangada
 
 1. Faça a jangada e ponha na água. Suba nela: você anda livre em cima.
@@ -177,11 +185,11 @@ Não mostre a ninguém o arquivo `chave.pem`: ele é a identidade do seu servido
 
 Só para Xbox Series X|S em **Dev Mode**, o modo de desenvolvedor da Microsoft. A demo não está na loja do Xbox e não funciona em um console comum.
 
-O arquivo do Xbox continua o da [0.1.0](https://github.com/martindevbr/CatchLycheesDemo/releases/tag/demo-0.1.0), que não joga junto com a 0.3.0 do Windows. O da 0.3.0 entra aqui depois de testado no console.
+1. Baixe **ExplorerLycheesDemo-Xbox-x64.msix** e **LEIA-ME-Xbox.txt** na [versão mais nova](https://github.com/martindevbr/ExplorerLycheesDemo/releases/latest).
+2. Instale o pacote pelo Device Portal, como o LEIA-ME-Xbox.txt explica. Tem a 0.3.0? Instale por cima, sem desinstalar.
+3. No Dev Home, mude o tipo do jogo para **Game**. É preciso repetir isso depois de cada atualização.
 
-1. No console, abra o Dev Home e ligue o acesso remoto.
-2. No navegador do computador, abra o endereço que aparece ali e adicione o pacote da 0.1.0.
-3. No Dev Home, mude o tipo do aplicativo para **Game**. Sem isso, o jogo recebe pouca memória e fica lento.
+**"Jogar junto" ainda não funciona no Xbox.** Jogamos em um Xbox Series X. Ainda não testamos em um Series S.
 
 <!--/XBOX-->
 ## Problemas conhecidos
@@ -190,15 +198,13 @@ O arquivo do Xbox continua o da [0.1.0](https://github.com/martindevbr/CatchLych
 - A primeira abertura demora mais que as seguintes, também depois de trocar o driver da placa de vídeo.
 - O Windows ou o antivírus pode desconfiar do instalador, porque ele ainda não tem assinatura da Microsoft. Confira o SHA-256 antes de abrir.
 - Se o computador de quem abriu o mundo ficar sobrecarregado, os amigos podem cair. O jogo tenta voltar sozinho em alguns segundos.
-- Ainda não testamos jogar pela internet entre duas casas, nem partidas longas. Sem servidor, alguns roteadores não deixam os amigos entrar.
+- Ainda não testamos jogar pela internet entre duas casas, com internet lenta, com um servidor aberto por muitas horas, nem partidas longas. Sem servidor, alguns roteadores não deixam os amigos entrar.
 - A placa de vídeo pode parar de responder. Se isso acontecer, o jogo abre de novo sozinho e volta ao último salvamento.
 - Se a placa parar enquanto você joga com amigos: quem hospeda volta sozinho ao mundo, mas precisa abri-lo de novo e mandar o código novo. Quem é visitante volta ao menu e entra de novo por Jogar junto.
 - Uma queda de energia ou um defeito no disco pode apagar um mundo. Em Mundos, use **Salvar cópia** para o que você não quer perder.
-- Amigos e servidor precisam da mesma versão. A 0.2.0 e a 0.3.0 não jogam juntas.
+- Amigos e servidor precisam da mesma versão. A 0.4.0 não joga com a 0.3.0 nem com versões mais antigas.
 - Enquanto crescem, algumas árvores ainda mostram botões de flor ou folhas pequenas soltas por um instante.
-- Subindo um morro íngreme, um golpe de espada pode errar o inimigo.
-- Uma chuva longa na floresta pode afogar quem fica parado.
-- Jogando junto, um amigo não vê o rastro da sua estocada.
+- Subindo um morro íngreme, uma estocada pode passar por baixo do inimigo. Mire nele.
 - Mundos da demo podem não abrir em versões futuras.
 
 Achou outro? Escreva para contato@hexor.com.br. Conte o que você fazia e, se puder, mande uma imagem da tela.
@@ -230,16 +236,16 @@ Os textos completos aparecem antes da primeira partida e depois em Ajustes, Sobr
 
 # English
 
-**Catch Lychees Demo** is a 2D survival game for Windows. Earth sent one person to a new planet, much like our own. The rocket broke apart on landing. Dig, plant, build a shelter, make better tools and go deeper. The game itself is in Portuguese only.
+**Explorer Lychees Demo** is a 2D survival game for Windows. Earth sent one person to a new planet, much like our own. The rocket broke apart on landing. Dig, plant, build a shelter, make better tools and go deeper. The game itself is in Portuguese only.
 
 - **What is in the demo:** everything from wood and stone up to **iron and steel**, where progress ends. You can keep playing in your world.
 - **You need:** 64-bit Windows 10 (1803 or newer) or 11 and a DirectX 12 graphics card with a current driver. Not tried yet: Windows 10 and weak graphics built into the processor. WebView2 is no longer needed.
-- **Install:** download the installer from the table above, compare its SHA-256, and open it. It installs for you only, without an administrator. There is also a .zip without an installer. Windows may warn that it does not know the installer, because it is not signed. Your worlds of the older demo come over by themselves.
+- **Install:** if you have 0.3.0, install over it; worlds and settings stay. Download the installer from the table above, compare its SHA-256, and open it. It installs for you only, without an administrator. There is also a .zip without an installer. Windows may warn that it does not know the installer, because it is not signed. Your worlds of the older demo come over by themselves.
 - **Updates:** the game tells you when there is a newer version and opens this page. Install the new one over the old; your worlds stay. You can turn the notice off in the settings.
-- **New in 0.3.0:** a new opening film, more sword moves, throwing and a bow you draw, climbing with an iron knife, meat that spoils, and digging and building block by block with a controller. 0.3.0 and 0.2.0 cannot play together. Worlds from 0.1.2 and 0.2.0 open.
+- **New in 0.4.0:** heavy rain and water put out torches and camp fires, which light again when dry. A deleted world can be brought back for 7 days. Temperature and fog change softly between lands. Throwing past a friend works. 0.4.0 cannot play together with 0.3.0 or older, servers included. Worlds from 0.2.0 and 0.3.0 open; once saved in 0.4.0, do not count on opening them in an older version.
 - **Keys:** A and D walk, Shift runs, Space jumps, left button uses and breaks, right button opens, E opens the bag, M the map, Esc pauses. Controllers work too.
 - **Play together:** up to four people, all with the same version. The owner of the world picks *Jogar junto*, *Abrir para amigos*, and sends the code. Over the internet, forward the TCP port shown in the game (usually 47624) and send your public address with the code, or run the server. This part is still in test: it has been tried most with two players and works best on the same network.
-- **Xbox:** Series X|S in Dev Mode only. The Xbox file is still [0.1.0](https://github.com/martindevbr/CatchLycheesDemo/releases/tag/demo-0.1.0) and cannot play together with 0.3.0 on Windows. The 0.3.0 file comes here after it has been tested on the console.
+- **Xbox:** only for Xbox Series X|S in Developer Mode. You sideload ExplorerLycheesDemo-Xbox-x64.msix yourself through the Device Portal; LEIA-ME-Xbox.txt explains how, in Portuguese. Playing together does not work on the Xbox yet.
 - **Age and health:** we recommend it for ages 16 and up. This is our own advice, not an official rating. The game has flashes that may trigger seizures in people with photosensitive epilepsy.
 - **Terms:** play, record and stream it freely. Do not sell it or upload it elsewhere; share the link to this page.
 - **Privacy:** no account, no ads, no usage tracking, and we receive no data about your play. Players who connect directly can see each other's internet address, and that connection is not encrypted. At the start the game asks GitHub for a newer version; GitHub sees your internet address.
