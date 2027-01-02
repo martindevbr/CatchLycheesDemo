@@ -4,20 +4,21 @@ Um jogo de sobrevivência em 2D para Windows. A Terra mandou uma pessoa a um pla
 
 Cave, plante, construa um abrigo, faça ferramentas melhores e desça cada vez mais. À noite, tenha paredes, luz e uma arma. A terra, a areia, a água e o fogo se comportam como matéria de verdade: a areia escorre, a água procura o fundo e a madeira queima.
 
-> **Versão 0.4.3: atualizem todos juntos, e os servidores também.** Ela não joga com a 0.4.2 nem com versões mais antigas. Seus mundos continuam.
+> **Versão 0.5.0: atualizem todos juntos, e os servidores também.** Ela não joga com a 0.4.3 nem com versões mais antigas. Seus mundos continuam, mas um mundo salvo aqui não abre mais nas versões antigas.
 
 [English below](#english)
 
 ## O que a demo tem
 
-- Um mundo novo a cada partida, com dia e noite, bichos, plantas, cavernas e inimigos.
+- Um mundo novo a cada partida, que começa em uma ilha, com dia e noite, bichos, plantas, cavernas e inimigos.
 - O caminho da madeira e da pedra até o **ferro e o aço**. Ali o progresso da demo termina. Você pode continuar jogando no seu mundo.
 - Um treinamento curto para quem nunca jogou. Dá para pular.
 - Espadas com vários golpes, arco, e arremesso do que estiver na mão.
 - Caça e pesca: a carne estraga, mas dá para secar e defumar.
 - Roça com sementes, colmeias com mel, previsão do tempo, chuva, neve e meteoros.
-- Um mar com corais, cardumes, algas e navios afundados.
-- Barcos, e uma jangada que cresce e leva uma casa em cima.
+- Um mar fundo com corais, cardumes, tubarões e navios afundados. Com o equipamento certo, você mergulha até 40 metros.
+- Barcos, um navio de aço, e uma jangada que cresce e leva uma casa em cima.
+- Casas com carpintaria e chaminé, armadilhas e defesas de madeira.
 - Um jogador, ou até quatro juntos.
 
 É uma versão de teste: há erros, e algumas coisas ainda vão mudar. A demo guarda os mundos em uma pasta só dela.
@@ -26,7 +27,7 @@ Cave, plante, construa um abrigo, faça ferramentas melhores e desça cada vez m
 
 - Windows 10 (versão 1803 ou mais nova) ou 11, de 64 bits. Ainda não testamos em um PC com Windows 10.
 - Uma placa de vídeo com DirectX 12 e o driver em dia. Ainda não testamos em placas fracas, daquelas que vêm dentro do processador.
-- 590 MB livres no disco para instalar. O jogo instalado ocupa 375 MB, ou até 750 MB enquanto a versão anterior fica guardada.
+- 650 MB livres no disco para instalar. O jogo instalado ocupa 432 MB, ou até 864 MB enquanto a versão anterior fica guardada.
 - Não precisa mais do Microsoft Edge WebView2.
 - Teclado e mouse, ou um controle.
 
@@ -36,11 +37,10 @@ Os arquivos estão na [versão mais nova](https://github.com/martindevbr/Explore
 
 | Arquivo | Para quê | Tamanho | SHA-256 |
 |---|---|---|---|
-| ExplorerLycheesDemo-Instalar.exe | jogar no Windows | 375 MB | `24a95bb575923ed0f998b8a9b2afde5087d56fc0f0a0aeebe4372b9d8e2cc8cd` |
-| ExplorerLycheesDemo-Windows.zip | o mesmo jogo, sem instalador | 371 MB | `ce1c4dd7414715ff9e118c5abc7999e6003e26133c1cb4d1bffd1ab03156d257` |
-| ExplorerLycheesDemo-Server-windows-x64.zip | servidor, Windows | 1,9 MB | `3fe27a7ebeec2056add639e94a5a6edf62f63c38c8db986f16a9f066725ed7f7` |
-| ExplorerLycheesDemo-Server-linux-x64.tar.gz | servidor, Linux | 1,9 MB | `49c8d97607ec726ae95fab50850a991e6d24843a4f7c63d5f42c97607f84f09d` |
-| ExplorerLycheesDemo-Xbox-x64.msix | Xbox Series X\|S em Dev Mode | 368 MB | `27952833ecdc413f532e2fef1bdf1ec7549dc557b4eafd1768233a83e5cc3535` |
+| ExplorerLycheesDemo-Instalar.exe | jogar no Windows | 432 MB | `c06b0556f5d17ceda985c5e1625cff92045c7c6469fd3b8082215e8616d77741` |
+| ExplorerLycheesDemo-Windows.zip | o mesmo jogo, sem instalador | 427 MB | `59259c139051af8d6f62a2ca0c574c3c3a41a27b6ad8f8a64d1ca0f5e4679c0e` |
+| ExplorerLycheesDemo-Server-windows-x64.zip | servidor, Windows | 2,2 MB | `542f45adc069b9be5151ee1a4fffc891f84e984c0e776e8579f6f8af03572712` |
+| ExplorerLycheesDemo-Server-linux-x64.tar.gz | servidor, Linux | 2,2 MB | `78617256b48841528c0737f2077ddd4bd8f601ad559585c10c31dfaf1f9d8e8f` |
 
 `lista.txt` diz ao jogo qual é a versão mais nova. Você não precisa baixar esse arquivo.
 
@@ -60,7 +60,7 @@ Get-FileHash .\ExplorerLycheesDemo-Instalar.exe
 
 O resultado tem de ser igual ao SHA-256 da tabela. Se for diferente, apague o arquivo.
 
-**Quem já jogava a demo:** instale por cima: mundos e ajustes continuam. Os mundos das versões anteriores, desde a 0.2.0, também abrem. Depois de salvar um deles aqui, não conte com abri-lo em uma versão anterior à 0.4.0. A 0.4.2 abre os mundos da 0.4.3, mas lá uma casa que só fica de pé por causa das portas ou das paredes de fundo desaba.
+**Quem já jogava a demo:** instale por cima: mundos e ajustes continuam. Os mundos das versões anteriores, desde a 0.2.0, também abrem. Depois de salvo na 0.5.0, um mundo não abre mais na 0.4.3 nem nas mais antigas. Por isso o jogo guarda antes uma cópia dele como era, em `%LOCALAPPDATA%\CatchLycheesDemo\native\copies`.
 
 **Atualizar:** o jogo avisa quando há uma versão nova e abre esta página. Baixe o instalador novo e instale por cima: seus mundos e ajustes continuam. O jogo não baixa nem instala nada sozinho. Em Ajustes, Sobre, você pode desligar o aviso.
 
@@ -173,7 +173,7 @@ Em Ajustes dá para trocar segurar e soltar por dois toques, esconder o caminho 
 
 ## Jogar junto
 
-Até **quatro pessoas** no mesmo mundo. Todos precisam da mesma versão, a 0.4.3, e o servidor também.
+Até **quatro pessoas** no mesmo mundo. Todos precisam da mesma versão, a 0.5.0, e o servidor também.
 
 Esta parte ainda está em teste. Ela foi mais testada com duas pessoas e funciona melhor na mesma rede. Quem abre o mundo deve ser quem tem o computador mais forte.
 
@@ -188,7 +188,7 @@ Dê o código só a quem você conhece. A conexão entre dois jogadores é diret
 
 ## Servidor
 
-O servidor deixa um mundo aberto o tempo todo, para até quatro pessoas, sem ninguém precisar ser o dono da partida. Ele não tem janela e roda em Linux ou Windows de 64 bits. Uma máquina pequena basta: 1 processador e 1 GB de memória. Ele precisa ser da mesma versão do jogo: para a 0.4.3, troque também o servidor.
+O servidor deixa um mundo aberto o tempo todo, para até quatro pessoas, sem ninguém precisar ser o dono da partida. Ele não tem janela e roda em Linux ou Windows de 64 bits. Uma máquina pequena basta: 1 processador e 1 GB de memória. Ele precisa ser da mesma versão do jogo: para a 0.5.0, troque também o servidor.
 
 1. Rode o servidor uma vez em uma pasta vazia. Ele cria `servidor.toml` e `convite.txt`.
 2. Em `servidor.toml`, preencha `endereco` com o endereço da máquina. Reinicie o servidor.
@@ -198,23 +198,15 @@ O servidor deixa um mundo aberto o tempo todo, para até quatro pessoas, sem nin
 
 Não mostre a ninguém o arquivo `chave.pem`: ele é a identidade do seu servidor. Convide só amigos, porque quem altera o próprio jogo ainda consegue trapacear.
 
-<!--XBOX-->
 ## Xbox
 
-Só para Xbox Series X|S em **Dev Mode**, o modo de desenvolvedor da Microsoft. A demo não está na loja do Xbox e não funciona em um console comum.
+A 0.5.0 ainda não saiu para o Xbox. Lá continua a [0.4.3](https://github.com/martindevbr/ExplorerLycheesDemo/releases/tag/demo-0.4.3), só para Xbox Series X|S em **Dev Mode**, o modo de desenvolvedor da Microsoft. Ela não funciona em um console comum.
 
-1. Baixe **ExplorerLycheesDemo-Xbox-x64.msix** e **LEIA-ME-Xbox.txt** na [versão mais nova](https://github.com/martindevbr/ExplorerLycheesDemo/releases/latest).
-2. Instale o pacote pelo Device Portal, como o LEIA-ME-Xbox.txt explica. Já tem a demo no console? Instale por cima, sem desinstalar.
-3. No Dev Home, mude o tipo do jogo para **Game**. É preciso repetir isso depois de cada atualização.
+Nessa página estão o **ExplorerLycheesDemo-Xbox-x64.msix** e o **LEIA-ME-Xbox.txt**, que explica como instalar. A 0.4.3 e a 0.5.0 não jogam juntas, e **"Jogar junto" ainda não funciona no Xbox**.
 
-**"Jogar junto" ainda não funciona no Xbox.** Jogamos versões anteriores em um Xbox Series X. A 0.4.3 ainda não foi testada no console, e nenhuma versão em um Series S.
-
-<!--/XBOX-->
 ## Problemas conhecidos
 
-- Ainda não testamos o novo jeito de cavar com um controle de verdade na mão, nem no Xbox.
-- Em uma janela pequena (1024x768), com o controle, o texto da Bancada na tela de criação passa um pouco da moldura. A correção está em testes.
-- Formigas podem montar o formigueiro em cima da cauda do foguete e cobrir parte dela com terra. A correção está em testes.
+- Ainda não testamos o jogo com um controle de verdade na mão.
 - Em computadores mais fracos, o jogo pode ficar lento em lugares com muita água, fogo ou bichos.
 - A primeira abertura demora mais que as seguintes, também depois de trocar o driver da placa de vídeo.
 - O Windows ou o antivírus pode desconfiar do instalador, porque ele ainda não tem assinatura da Microsoft. Confira o SHA-256 antes de abrir.
@@ -223,7 +215,7 @@ Só para Xbox Series X|S em **Dev Mode**, o modo de desenvolvedor da Microsoft. 
 - A placa de vídeo pode parar de responder. Se isso acontecer, o jogo abre de novo sozinho e volta ao último salvamento.
 - Se a placa parar enquanto você joga com amigos: quem hospeda volta sozinho ao mundo, mas precisa abri-lo de novo e mandar o código novo. Quem é visitante volta ao menu e entra de novo por Jogar junto.
 - Uma queda de energia ou um defeito no disco pode apagar um mundo. Em Mundos, use **Salvar cópia** para o que você não quer perder.
-- A 0.4.3 não joga com a 0.4.2 nem com versões mais antigas.
+- A 0.5.0 não joga com a 0.4.3 nem com versões mais antigas.
 - Enquanto crescem, algumas árvores ainda mostram botões de flor ou folhas pequenas soltas por um instante.
 - Subindo um morro íngreme, uma estocada pode passar por baixo do inimigo. Mire nele.
 - Mundos da demo podem não abrir em versões futuras.
@@ -263,10 +255,10 @@ Os textos completos aparecem antes da primeira partida e depois em Ajustes, Sobr
 - **You need:** 64-bit Windows 10 (1803 or newer) or 11 and a DirectX 12 graphics card with a current driver. Not tried yet: Windows 10 and weak graphics built into the processor. WebView2 is no longer needed.
 - **Install:** if you have an older version, install over it; worlds and settings stay. Download the installer from the table above, compare its SHA-256, and open it. It installs for you only, without an administrator. There is also a .zip without an installer. Windows may warn that it does not know the installer, because it is not signed. Your worlds of the older demo come over by themselves.
 - **Updates:** the game tells you when there is a newer version and opens this page. Install the new one over the old; your worlds stay. You can turn the notice off in the settings.
-- **New in 0.4.3:** doors and back walls now carry a house, the floating eye, the ghost and the falling stars are gone from the nights, no meteor falls within 150 blocks of the bed you used last, and the Pulse is gone. Everyone who plays together has to update, servers too: 0.4.3 does not play with 0.4.2 or older.
+- **New in 0.5.0:** new worlds begin on an island in a deep sea, with diving gear, sharks and wrecks down to 40 metres. Magic is gone; gear, medicine, traps and carpentry take its place. Buildings of others are rare and in ruins. Everyone who plays together has to update, servers too: 0.5.0 does not play with 0.4.3 or older. A world saved in 0.5.0 no longer opens in older versions; the game keeps a copy of it as it was.
 - **Keys:** A and D walk, Shift runs, Space jumps, left button uses and breaks, right button opens, E opens the bag, M the map, Esc pauses. Controllers work too.
-- **Play together:** up to four people. Everyone needs the same version, 0.4.3, and so does the server. The owner of the world picks *Jogar junto*, *Abrir para amigos*, and sends the code. Over the internet, forward the TCP port shown in the game (usually 47624) and send your public address with the code, or run the server. This part is still in test: it has been tried most with two players and works best on the same network.
-- **Xbox:** only for Xbox Series X|S in Developer Mode. You sideload ExplorerLycheesDemo-Xbox-x64.msix yourself through the Device Portal; LEIA-ME-Xbox.txt explains how, in Portuguese. Playing together does not work on the Xbox yet, and 0.4.3 has not been tried on the console.
+- **Play together:** up to four people. Everyone needs the same version, 0.5.0, and so does the server. The owner of the world picks *Jogar junto*, *Abrir para amigos*, and sends the code. Over the internet, forward the TCP port shown in the game (usually 47624) and send your public address with the code, or run the server. This part is still in test: it has been tried most with two players and works best on the same network.
+- **Xbox:** 0.5.0 is not out for the Xbox yet. [0.4.3](https://github.com/martindevbr/ExplorerLycheesDemo/releases/tag/demo-0.4.3) stays there, only for Xbox Series X|S in Developer Mode. The two cannot play together.
 - **Age and health:** we recommend it for ages 16 and up. This is our own advice, not an official rating. The game has flashes that may trigger seizures in people with photosensitive epilepsy.
 - **Terms:** play, record and stream it freely. Do not sell it or upload it elsewhere; share the link to this page.
 - **Privacy:** no account, no ads, no usage tracking, and we receive no data about your play. Players who connect directly can see each other's internet address, and that connection is not encrypted. At the start the game asks GitHub for a newer version; GitHub sees your internet address.
